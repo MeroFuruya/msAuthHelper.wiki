@@ -1,12 +1,12 @@
 Welcome to the msAuthHelper wiki!
 
-## downlaod
+## Downlaod
 
 Download the zip file from the [release page](https://github.com/MeroFuruya/msAuthHelper/releases/latest) and extract it.
 
 in there is the executable `msAuthHelper.exe`.
 
-## usage
+## Usage
 
 ```ps1
 .\msAuthHelper.exe [port]
