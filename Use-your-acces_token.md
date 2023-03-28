@@ -14,5 +14,6 @@ pm.request.addHeader({
 ### 2:
 or you set the Authorisation Type to `Bearer Token`
 and paste your `acces_token` in the token-text-box.
+
 ![postman](https://user-images.githubusercontent.com/80584154/228253012-3dd3ac41-28b4-4ee5-9e95-d76aaafce901.jpeg)
 
