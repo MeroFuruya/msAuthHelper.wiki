@@ -1,4 +1,4 @@
-You have two different options to set you `acces_token` in the `Microsoft Graph`-Collection:
+You have two different options to set you `acces_token` in the `Microsoft Graph`-Collection before you can play around with the Graph-Api:
 
 ### 1:
 You can set this as your `Pre-request Script` and replace `<your acces_token>` with your `acces_token`:
