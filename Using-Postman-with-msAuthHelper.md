@@ -10,7 +10,7 @@ We need those two Postman collections:
 Fork them both.
 
 
-## Contents:
+## Contents
 - [Get acces_token](get-acces_token)
 - [Use your acces_token](Use-your-acces_token)
 
